@@ -13,6 +13,8 @@ import Totalmoney from './components/totalMoney/totalMoney';
 
 function App() {
 
+  const [contador, setContador] = useState(0)
+
   const [num, setNum] = useState(1)
   const [log, setLog] = useState(false)
   const [listTransactions, setListTransactions] = useState([
