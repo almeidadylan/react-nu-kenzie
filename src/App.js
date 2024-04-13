@@ -2,18 +2,24 @@ import './App.css';
 import NuKenzieWhite from './components/logo/logoWhite'
 import Descricao from './components/texto/texto'
 import Botaopink from './components/botoes/botaoPink';
-import caixas from './CutPaste_2022-02-10_15-22-39-302.png'
+import caixas from './assets/img/CutPaste_2022-02-10_15-22-39-302.png'
 import React, {useState} from 'react';
 import BotaoGray from './components/botoes/botaoGray';
 import NuBlack from './components/logo/logoBlack';
 import Formulario from './components/form/form'
 import List from './components/list/list'
 import Totalmoney from './components/totalMoney/totalMoney';
+import Routes from './Routes/Routes';
 
 
 function App() {
+  return <Routes />
+}
 
-  const [contador, setContador] = useState(0)
+export default App;
+
+/*
+const [contador, setContador] = useState(0)
 
   const [num, setNum] = useState(1)
   const [log, setLog] = useState(false)
@@ -74,6 +80,4 @@ function App() {
     </section>
   )
   }
-}
-
-export default App;
+*/
