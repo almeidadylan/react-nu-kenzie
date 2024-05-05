@@ -1,20 +1,11 @@
 import './App.css';
-import NuKenzieWhite from './components/logo/logoWhite'
-import Descricao from './components/texto/texto'
-import Botaopink from './components/botoes/botaoPink';
-import caixas from './assets/img/CutPaste_2022-02-10_15-22-39-302.png'
-import React, {useState} from 'react';
-import BotaoGray from './components/botoes/botaoGray';
-import NuBlack from './components/logo/logoBlack';
-import Formulario from './components/form/form'
-import List from './components/list/list'
-import Totalmoney from './components/totalMoney/totalMoney';
+//import React, {useState} from 'react';
 import Routes from './Routes/Routes';
 
 
-function App() {
-  return <Routes />
-}
+const App = () => {
+  return <Routes />;
+};
 
 export default App;
 

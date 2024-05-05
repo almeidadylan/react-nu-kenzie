@@ -1,5 +1,7 @@
 import { Route } from "react-router-dom";
 import { Switch } from "react-router-dom";
+import Home from "../pages/Dashbord/Home/dashbord";
+import Login from "../pages/Login/login";
 import PaginaInicial from "../pages/Pagina_Inicial/Pagina_Inicial";
 
 const Routes = () => {
@@ -9,9 +11,10 @@ const Routes = () => {
                 <PaginaInicial />
             </Route>
             <Route path="/login" >
-                <div>
-                    <h1>teste</h1>
-                </div>
+                <Login />
+            </Route>
+            <Route path="/home">
+                <Home />
             </Route>
         </Switch>
   );

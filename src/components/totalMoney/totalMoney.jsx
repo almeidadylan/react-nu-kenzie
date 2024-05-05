@@ -1,4 +1,4 @@
-function Totalmoney({listTransactions, reduzir}){
+function TotalMoney({listTransactions, reduzir}){
 
     return (
         <div className="card-total-value">
@@ -7,4 +7,4 @@ function Totalmoney({listTransactions, reduzir}){
         </div>
     )
 }
-export default Totalmoney
+export default TotalMoney
