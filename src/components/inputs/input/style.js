@@ -8,6 +8,6 @@ export const InputStyle = styled.input`
     color: ${props => props.color};
     background-color: ${props => props.background};
     border-radius: ${props => props.border_radius};
-    border: ${props => props.b};
+    border: ${props => props.border};
     type: ${props => props.type};
 `;
