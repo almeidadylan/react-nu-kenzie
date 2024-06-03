@@ -3,6 +3,7 @@ import { Switch } from "react-router-dom";
 import Home from "../pages/Dashbord/Home/dashbord";
 import Login from "../pages/Login/login";
 import PaginaInicial from "../pages/Pagina_Inicial/Pagina_Inicial";
+import Signup from "../pages/Signup/signup";
 
 const Routes = () => {
   return (
@@ -15,6 +16,9 @@ const Routes = () => {
             </Route>
             <Route path="/home">
                 <Home />
+            </Route>
+            <Route path="/signup">
+                <Signup />
             </Route>
         </Switch>
   );

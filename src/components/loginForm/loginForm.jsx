@@ -36,7 +36,7 @@ function LoginForm() {
           bd={"solid 1px #c0c0c0"}
         />
       </DivStyled>
-      <PStyled>Não possui conta? Crie sua conta</PStyled>
+      <PStyled onClick={() => history.push("/signup")}>Não possui conta? Crie sua conta</PStyled>
       <Button
         text={"Login"}
         onClick={() => history.push("/home")}

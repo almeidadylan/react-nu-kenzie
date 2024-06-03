@@ -29,12 +29,21 @@ export const FormStyled = styled.section`
     }
 `;
 
+
+
+
 export const DivStyled = styled.div`
 
 `;
 
-export const PStyled = styled.p`
+export const PStyled = styled.a`
     color: #404040;
     margin: 15px 0 20px 0;
     font-size: 13px;
+    cursor: pointer;
+
+    &:hover {
+        color: blue;
+    }
+
 `;

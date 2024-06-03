@@ -12,13 +12,13 @@ const Login = () => {
 
     return (
         <section className="App">
-      <header className="App-header">
-        <div className="App-header">
-        <img className="caixa" src={caixas} />
-          <LoginForm />
-        </div>
-      </header>
-    </section>
+          <header className="App-header">
+            <div className="App-header">
+              <img className="caixa" src={caixas} />
+              <LoginForm />
+            </div>
+          </header>
+        </section>
     );
 };
 
