@@ -1,14 +1,14 @@
-import BotaoPink from "../../components/botoes/botaoPink";
+//import BotaoPink from "../../components/botoes/botaoPink";
 import NuKenzieWhite from "../../components/logo/logoWhite";
 import Descricao from "../../components/texto/texto";
 import caixas from "../../assets/img/CutPaste_2022-02-10_15-22-39-302.png"
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import Button from "../../components/botoes/button/button";
 
 
 const PaginaInicial = () => {
 
-  const history = useHistory()
+  const history = useNavigate()
 
   return (
     <section className="App">

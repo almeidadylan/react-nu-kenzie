@@ -1,13 +1,12 @@
-import { Route } from "react-router-dom";
-import { Switch } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 import Home from "../pages/Dashbord/Home/dashbord";
 import Login from "../pages/Login/login";
 import PaginaInicial from "../pages/Pagina_Inicial/Pagina_Inicial";
 import Signup from "../pages/Signup/signup";
 
-const Routes = () => {
+const RoutesApp = () => {
   return (
-        <Switch>
+        <Routes>
             <Route exact path="/">
                 <PaginaInicial />
             </Route>
@@ -20,8 +19,8 @@ const Routes = () => {
             <Route path="/signup">
                 <Signup />
             </Route>
-        </Switch>
+        </Routes>
   );
 };
 
-export default Routes;
+export default RoutesApp;

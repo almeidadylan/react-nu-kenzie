@@ -1,11 +1,11 @@
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import Button from "../botoes/button/button";
 import { DivStyled, FormStyled, H3Styled, H6Styled, PStyled } from "./style";
 import NuBlack from "../logo/logoBlack";
 import Input from "../inputs/input/input";
 
 function LoginForm() {
-  const history = useHistory();
+  const history = useNavigate();
 
   return (
     <FormStyled>
@@ -36,7 +36,9 @@ function LoginForm() {
           bd={"solid 1px #c0c0c0"}
         />
       </DivStyled>
-      <PStyled onClick={() => history.push("/signup")}>Não possui conta? Crie sua conta</PStyled>
+      <PStyled onClick={() => history.push("/signup")}>
+        Não possui conta? Crie sua conta
+      </PStyled>
       <Button
         text={"Login"}
         onClick={() => history.push("/home")}

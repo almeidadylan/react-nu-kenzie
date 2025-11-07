@@ -1,12 +1,12 @@
 import caixas from "../../assets/img/CutPaste_2022-02-10_15-22-39-302.png"
-import { useHistory } from "react-router-dom";
+//import { useNavigate } from "react-router-dom";
 import SignupForm from "../../components/signupForm/signupForm";
 //import LoginForm from "../../components/loginForm/loginForm";
 
 
 const Signup = () => { 
 
-    const history = useHistory();
+    //const history = useNavigate();
 
     return (
         <section className="App">

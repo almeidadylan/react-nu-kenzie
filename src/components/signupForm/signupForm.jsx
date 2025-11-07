@@ -1,11 +1,11 @@
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import Button from "../botoes/button/button";
 import Input from "../inputs/input/input";
 import { DivStyled, FormStyled, H3Styled, H6Styled, PStyled } from "./style";
 
 
 function SignupForm () {
-    const history = useHistory();
+    const history = useNavigate();
 
     return (
         <FormStyled>
