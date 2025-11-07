@@ -7,17 +7,17 @@ import Signup from "../pages/Signup/signup";
 const RoutesApp = () => {
   return (
         <Routes>
-            <Route exact path="/">
-                <PaginaInicial />
+            <Route exact path="/" 
+                element={<PaginaInicial />}>
             </Route>
-            <Route path="/login" >
-                <Login />
+            <Route path="/login" 
+                element={<Login />}>
             </Route>
-            <Route path="/home">
-                <Home />
+            <Route path="/home" 
+                element={<Home />}>
             </Route>
-            <Route path="/signup">
-                <Signup />
+            <Route path="/signup" 
+                element={<Signup />}>
             </Route>
         </Routes>
   );

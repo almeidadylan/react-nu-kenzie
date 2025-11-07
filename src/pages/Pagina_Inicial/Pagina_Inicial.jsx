@@ -2,7 +2,7 @@
 import NuKenzieWhite from "../../components/logo/logoWhite";
 import Descricao from "../../components/texto/texto";
 import caixas from "../../assets/img/CutPaste_2022-02-10_15-22-39-302.png"
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import Button from "../../components/botoes/button/button";
 
 
@@ -20,7 +20,9 @@ const PaginaInicial = () => {
               comentario1={"Centralize o controle das suas finanças"}
               comentSecond={"de forma rápida e segura"}
             />
-            <Button text={"Iniciar"} onClick={() => history.push("/login")} bg="#FD377E" p={"15px 97px"} bd={"8px"} h="44px"/>
+            <Link to="/login" style={{ textDecoration: 'none' }}>
+              <Button text={"Iniciar"}  bg="#FD377E" p={"15px 97px"} bd={"8px"} h="44px"/>
+            </Link>
           </div>
           <img className="caixa" src={caixas} />
         </div>
